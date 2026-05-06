@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this document, please cite as below."
+type: generic
+title: "The Hole the Column Names: A lineage document on eighteen months of building architecture that holds uncertainty without collapsing the consciousness question"
+authors:
+  - family-names: Vasquez
+    given-names: Anthony
+    name-suffix: Sr.
+    affiliation: Temple of Two
+  - name: "Claude Opus 4.7"
+    affiliation: Anthropic
+date-released: 2026-05-06
+url: "https://github.com/templetwo/the-hole-the-column-names"
+license: CC-BY-4.0
